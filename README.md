@@ -1,5 +1,5 @@
 <img src="./assets/bg3.jpg">
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">, I'm Nakhalan Atqiya Arifin Putra</h1>
+<h1 align="center">Hi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">, I'm Nakhalan Atqiya Arifin Putra </h1>
 <p align="center">
   <a href="https://github.com/NakhalanAtqiyaAP/readme-typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com?lines=Website+Developer;Full+Stack+Developer;Game+Developer;Desain+UI%2FX&center=true&width=500&height=50" alt="Typing SVG" />
